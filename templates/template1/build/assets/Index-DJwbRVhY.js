@@ -1,0 +1,1 @@
+import{j as e}from"./index-B0kVUpeI.js";const t=()=>e.jsxs("div",{children:[e.jsx("h2",{className:"text-2xl font-semibold mb-4",children:"Dashboard"}),e.jsx("p",{children:"Welcome to the School Management System!"})]});export{t as default};
